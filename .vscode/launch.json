@@ -2,21 +2,23 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug Aplikasi Tugas (GDB)",
+      "name": "C/C++ Runner: Debug Session",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/tugas",
-      "windows": {
-        "program": "${workspaceFolder}/tugas.exe"
-      },
       "args": [],
       "stopAtEntry": false,
-      "cwd": "${workspaceFolder}",
-      "environment": [],
-      "externalConsole": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/LENOVO/AppPengelolaanTugas",
+      "program": "c:/Users/LENOVO/AppPengelolaanTugas/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
-      "preLaunchTask": "Kompilasi Program C"
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
     }
   ]
 }
