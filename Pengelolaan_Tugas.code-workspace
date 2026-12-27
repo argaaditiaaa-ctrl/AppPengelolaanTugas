@@ -1,0 +1,9 @@
+{
+  "folders": [
+    {"name": "Pengelolaan Tugas Praktikum", "path": "."}
+  ],
+  "settings": {
+    "files.associations": {"*.c": "c"},
+    "editor.tabSize": 4
+  }
+}

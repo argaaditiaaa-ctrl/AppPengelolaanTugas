@@ -1,0 +1,5 @@
+T1|Membuat Flowchart|Algoritma|2|Selesai|26/12/2026
+T2|Latihan Array|Algoritma|0:30|Belum Selesai|26/12/2026
+T3|Membuat ERD|Basis Data|2|Belum Selesai|27/12/2026
+T4|Konfigurasi IP|Jaringan|1|Selesai|28/12/2026
+T5|Latihan SQL|Basis Data|2|Belum Selesai|30/12/2026
